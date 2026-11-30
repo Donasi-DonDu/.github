@@ -1,6 +1,4 @@
-# DonDu https://ibb.co.com/5g2KdZcB
-
-**Platform donasi uang dan barang dalam satu sistem.**
+<p align="center"> <img src="https://raw.githubusercontent.com/Donasi-DonDu/.github/main/profile/dondu-icon.svg" alt="Logo DonDu" width="180"> </p> <h1 align="center">DonDu</h1> <p align="center"><strong>Platform donasi uang dan barang dalam satu sistem.</strong></p>
 
 DonDu adalah platform donasi berbasis web yang menjadikan donasi barang sebagai bagian utama alur, bukan sekadar catatan tambahan pada campaign. Penggalang dapat merinci barang yang dibutuhkan, dan pendonasi tahu apa, berapa, dalam kondisi apa, serta ke mana bantuan diserahkan.
 
